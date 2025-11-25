@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.TextFlow?>
+
+<VBox alignment="CENTER" prefHeight="688.0" prefWidth="918.0" spacing="20.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.escenas.SceneController">
+
+    <padding>
+        <Insets bottom="20" left="20" right="20" top="20" />
+    </padding>
+
+    <AnchorPane fx:id="root" prefHeight="599" prefWidth="878">
+        <children>
+
+            <!-- Fondo full screen -->
+            <ImageView fx:id="background" fitHeight="599" fitWidth="878" layoutX="0" layoutY="0" preserveRatio="false">
+                <image>
+                    <Image url="@../../../img/Gemini_Generated_Image_lpy964lpy964lpy9.png" />
+                </image>
+            </ImageView>
+
+            <!-- Bordes -->
+            <Pane fx:id="p1" layoutX="12" layoutY="14" prefHeight="574" prefWidth="12" />
+            <Pane fx:id="p2" layoutX="851" layoutY="15" prefHeight="574" prefWidth="12" />
+            <Pane fx:id="p3" layoutX="49" layoutY="-10" prefHeight="18" prefWidth="845" />
+            <Pane fx:id="p4" layoutX="18" layoutY="566" prefHeight="18" prefWidth="845" />
+
+            <!-- Jugador -->
+            <ImageView fx:id="jugador" fitHeight="80" fitWidth="52" layoutX="598" layoutY="390" pickOnBounds="true" preserveRatio="true">
+                <image>
+                    <Image url="@../../../img/idle.png" />
+                </image>
+            </ImageView>
+      
+            <!-- ENEMY (IMPORTANTE) -->
+            <ImageView fx:id="enemy" fitHeight="120" fitWidth="120" layoutX="218.0" layoutY="93.0" pickOnBounds="true" preserveRatio="true">
+
+            </ImageView>
+
+            <!-- FOOD SPRITE PLANTILLA (oculto) -->
+            <ImageView fx:id="foodSprite" fitHeight="40" fitWidth="40" layoutX="-200" layoutY="-200" visible="false">
+                <image>
+                    <Image url="@../../../img/food.png" />
+                </image>
+            </ImageView>
+
+            <!-- MED SPRITE PLANTILLA (oculto) -->
+            <ImageView fx:id="medSprite" fitHeight="40" fitWidth="40" layoutX="-200" layoutY="-200" visible="false">
+                <image>
+                    <Image url="@../../../img/med.png" />
+                </image>
+            </ImageView>
+         <Label fx:id="lifeLabel" layoutX="35.0" layoutY="93.0" text="Label" textFill="RED">
+            <font>
+               <Font size="20.0" />
+            </font>
+         </Label>
+         <Label fx:id="foodLabel" layoutX="35.0" layoutY="240.0" text="Label">
+            <font>
+               <Font size="15.0" />
+            </font>
+         </Label>
+         <Label fx:id="ammoLabel" layoutX="35.0" layoutY="173.0" text="Label" textFill="#110071">
+            <font>
+               <Font size="15.0" />
+            </font>
+         </Label>
+         <Label fx:id="medkitLabel" layoutX="35.0" layoutY="267.0" text="Label" textFill="#110071">
+            <font>
+               <Font size="14.0" />
+            </font>
+         </Label>
+         <Label fx:id="specialAttackLabel" layoutX="35.0" layoutY="144.0" text="Label" textFill="#110071">
+            <font>
+               <Font size="15.0" />
+            </font>
+         </Label>
+
+
+        </children>
+    </AnchorPane>
+
+    <Label fx:id="svdbvbhdvhbhvcvx" />
+   <TextFlow prefHeight="200.0" prefWidth="200.0" />
+</VBox>
